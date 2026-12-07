@@ -68,3 +68,6 @@ Testing/
 .cache/
 /EvacuationSimulator/.vs/EvacuationSimulator.slnx/v18/Browse.VC.db-shm
 /EvacuationSimulator/.vs/EvacuationSimulator.slnx
+/.vs
+/EvacuationSimulator/EvacuationSimulator/x64/Debug
+*.user
